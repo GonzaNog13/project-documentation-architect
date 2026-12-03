@@ -1,0 +1,12 @@
+{
+  "name": "project-documentation-architect-marketplace",
+  "owner": { "name": "Gonzalo" },
+  "plugins": [
+    {
+      "name": "project-documentation-architect",
+      "source": "./",
+      "description": "Gera Proposta Técnica, Arquitetura, Plano de Execução e Handoff para projetos de software.",
+      "version": "0.1.0"
+    }
+  ]
+}

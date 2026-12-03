@@ -1,0 +1,8 @@
+{
+  "name": "project-documentation-architect",
+  "version": "0.1.0",
+  "description": "Gera documentação técnica e estratégica completa para projetos de software: Proposta Técnica, Arquitetura, Plano de Execução e Handoff.",
+  "author": { "name": "Gonzalo" },
+  "license": "MIT",
+  "keywords": ["documentation", "architecture", "handoff", "sprint-planning", "technical-writing"]
+}
